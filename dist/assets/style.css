@@ -171,3 +171,21 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .misi{margin:0;padding-left:22px;color:var(--mut);font-size:16px;line-height:1.6}
 .misi li{margin-bottom:12px}
 @media(max-width:900px){.ucards,.vm{grid-template-columns:1fr}}
+
+/* Placeholder foto: menunggu foto asli dari KSP */
+.ph{width:100%;height:100%;min-height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#061A38 0%,#0A2A55 45%,#0066B2 100%);color:rgba(255,255,255,.7);font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.ph span{padding:12px 18px;border:1px solid rgba(255,255,255,.25);border-radius:999px}
+
+/* Versi baru: beranda */
+.info-g{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.info{background:#fff;border:1px solid var(--g2);border-radius:var(--r);padding:26px;border-top:4px solid var(--blue)}
+.info span{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:8px}
+.info strong{font-size:17px;color:var(--navy);line-height:1.4}
+.info a{color:var(--blue-d)}
+.tags{display:flex;flex-wrap:wrap;gap:12px;align-content:flex-start;justify-content:flex-start}
+.tags span{border:1px solid var(--g2);border-radius:999px;padding:10px 18px;font-weight:600;color:var(--blue-d);font-size:15px;background:#fff}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 24px;margin:0 auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.gtile{flex:0 0 300px;margin:0;aspect-ratio:4/3;scroll-snap-align:start;border-radius:var(--r);overflow:hidden}
+.gtile .ph{height:100%}
+@media(max-width:900px){.info-g{grid-template-columns:1fr 1fr}.gtile{flex-basis:240px}}
+@media(max-width:560px){.info-g{grid-template-columns:1fr}}

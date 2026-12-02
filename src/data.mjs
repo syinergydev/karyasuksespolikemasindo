@@ -78,7 +78,7 @@ const PRODUCTS_ALL = [
 ];
 // Hanya yang teridentifikasi dari aset. Tanpa nomor/tanggal sertifikat.
 // Kategori yang tampil: tandai hide:true untuk menyembunyikan, hapus tanda itu untuk menampilkan lagi.
-export const CATS = CATS_ALL.filter(c => !c.hide);
+export const CATS = [];
 export const PRODUCTS = PRODUCTS_ALL.filter(p => CATS.some(c => c.k === p.c));
 // 3 foto hero yang bergantian (ganti/tambah nama gambar di sini)
 export const HERO_SLIDES = ['hero-gedung'];
