@@ -209,3 +209,27 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 
 /* Placeholder: teks disembunyikan, hanya latar */
 .ph span{display:none}
+
+/* Revisi tata letak (sentuhan akhir) */
+:root{--r:18px}
+.vcard{display:flex;align-items:center;gap:36px;width:100%;border:0;text-align:left;font:inherit;cursor:pointer;background:linear-gradient(135deg,#061A38 0%,#0A2A55 60%,#0066B2 100%);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,56px);box-shadow:0 16px 40px rgba(6,26,56,.18);transition:transform .35s,box-shadow .35s}
+.vcard:hover,.vcard:focus-visible{transform:translateY(-3px);box-shadow:0 24px 48px rgba(6,26,56,.26);outline:none}
+.vcard:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+.vcard .vtxt{display:flex;flex-direction:column;gap:10px}
+.vcard .veyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);font-weight:700}
+.vcard .vh{font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1.2;color:#fff}
+.vcard .vp{color:#d6e2f2;font-size:16px;line-height:1.6;max-width:520px}
+.vcard .vbtn{align-self:flex-start;margin-top:8px;background:#fff;color:var(--navy);padding:12px 24px;border-radius:999px;font-weight:700;font-size:15px}
+.vcard .vplay{flex:0 0 96px;height:96px;border-radius:50%;background:var(--blue);position:relative;box-shadow:0 0 0 14px rgba(0,102,178,.22)}
+.vcard .vplay::after{content:"";position:absolute;top:50%;left:55%;transform:translate(-50%,-50%);border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #fff}
+@media(max-width:700px){.vcard{flex-direction:column;align-items:flex-start;gap:22px}.vcard .vplay{flex-basis:72px;width:72px;height:72px}}
+/* Hierarki & ritme */
+.hero{min-height:78vh}
+.sec{padding-block:clamp(56px,8vw,112px)}
+.sec h2{font-size:clamp(28px,3.6vw,46px);line-height:1.15;letter-spacing:-.01em}
+.lead{font-size:clamp(16px,1.6vw,18px);line-height:1.7}
+.info{padding:28px 26px;border-radius:var(--r);box-shadow:0 6px 18px rgba(6,26,56,.05)}
+.info strong{font-size:18px}
+.vm-c{border-radius:var(--r);box-shadow:0 6px 18px rgba(6,26,56,.05)}
+.tags span{font-size:14px;padding:10px 18px}
+.ph{border-radius:var(--r)}
