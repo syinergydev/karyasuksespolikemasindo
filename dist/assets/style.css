@@ -151,3 +151,23 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .hslide img{width:100%;height:100%;object-fit:cover}
 .hslide:first-child{opacity:1}
 @keyframes heroFade{0%{opacity:0}4%{opacity:1}30%{opacity:1}36%{opacity:0}100%{opacity:0}}
+
+/* Revisi kerja: satu gambar hero statis */
+.hslide:only-child{animation:none;opacity:1}
+/* Kartu produk unggulan */
+.ucards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ucard{display:block;background:#fff;border:1px solid var(--g2);border-radius:var(--r);overflow:hidden;text-decoration:none;color:inherit;transition:transform .3s,box-shadow .3s}
+.ucard:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(6,26,56,.12)}
+.ucard-img{aspect-ratio:4/3;overflow:hidden}
+.ucard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ucard-t{padding:22px 24px}
+.ucard-t h3{margin:0 0 6px;font-size:24px;color:var(--navy)}
+.ucard-t span{color:var(--blue-d);font-weight:600;font-size:15px}
+/* Visi misi */
+.vm{display:grid;grid-template-columns:1fr 1.4fr;gap:24px}
+.vm-c{background:#fff;border:1px solid var(--g2);border-radius:var(--r);padding:40px;border-top:4px solid var(--blue)}
+.vm-c h3{font-size:28px;margin:0 0 16px;color:var(--navy)}
+.vm-c p{margin:0;color:var(--mut);font-size:17px;line-height:1.6}
+.misi{margin:0;padding-left:22px;color:var(--mut);font-size:16px;line-height:1.6}
+.misi li{margin-bottom:12px}
+@media(max-width:900px){.ucards,.vm{grid-template-columns:1fr}}

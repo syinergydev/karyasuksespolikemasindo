@@ -1,6 +1,6 @@
 // Semua fakta diambil dari situs KSP asli (ZIP). Ubah di sini, lalu `npm run build`.
 export const FLAGS = {
-  DEMO_NOTES: true,      // tampilkan catatan "perlu konfirmasi owner" (matikan sebelum live)
+  DEMO_NOTES: false,      // tampilkan catatan "perlu konfirmasi owner" (matikan sebelum live)
   SHOW_PARTNERS: true,   // section Mitra & Relasi Bisnis aktif (versi demo; konfirmasi owner & izin logo sebelum live)
   SHOW_HOURS: true,      // jam operasional dari website resmi: Senin-Sabtu 08.00-17.00 WIB
   SITE_URL: 'https://karyasuksespolikemasindo.com',
@@ -81,7 +81,7 @@ const PRODUCTS_ALL = [
 export const CATS = CATS_ALL.filter(c => !c.hide);
 export const PRODUCTS = PRODUCTS_ALL.filter(p => CATS.some(c => c.k === p.c));
 // 3 foto hero yang bergantian (ganti/tambah nama gambar di sini)
-export const HERO_SLIDES = ['hero-gedung', 'gedung-lebar', 'mesin'];
+export const HERO_SLIDES = ['hero-gedung'];
 export const CERTS = [
   { k: 'halal', n: ['Halal BPJPH', 'Halal BPJPH'], d: ['KSP menyatakan telah bersertifikat Halal BPJPH.', 'KSP states it holds Halal BPJPH certification.'] },
   { k: 'iso', n: ['ISO 9001', 'ISO 9001'], d: ['Tercatat sebagai perusahaan terdaftar ISO 9001 (sistem manajemen mutu).', 'Listed as an ISO 9001 registered company (quality management).'] },

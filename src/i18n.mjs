@@ -1,5 +1,19 @@
 // Format: kunci: [Indonesia, English]
 export const S = {
+  xprodH: ['Produk Unggulan', 'Featured Products'],
+  xvisiH: ['Visi', 'Vision'],
+  xvisiP: ['Menjadi produsen kemasan plastik terpercaya di Indonesia yang menyediakan produk berkualitas, konsisten, dan sesuai kebutuhan pasar perdagangan dan rumah tangga.', 'A trusted plastic packaging manufacturer in Indonesia.'],
+  xmisiH: ['Misi', 'Mission'],
+  xmisi: [[
+    'Menghadirkan solusi kemasan yang responsif, presisi, dan kompetitif.',
+    'Didukung sistem produksi efisien dan jaminan mutu yang ketat.',
+    'Pengiriman tepat waktu serta layanan purna jual yang andal.'
+  ], [
+    'Responsive, precise and competitive packaging solutions.',
+    'Supported by efficient production and strict quality assurance.',
+    'On-time delivery and reliable after-sales service.'
+  ]],
+
   skip: ['Lewati ke konten', 'Skip to content'],
   home: ['Beranda', 'Home'], about: ['Tentang Kami', 'About Us'], products: ['Produk Kami', 'Our Products'],
   certs: ['Sertifikasi', 'Certifications'], articles: ['Artikel', 'Articles'], contact: ['Kontak', 'Contact'],
@@ -40,7 +54,7 @@ export const S = {
   wa: ['WhatsApp', 'WhatsApp'], email: ['Email', 'Email'], maps: ['Google Maps', 'Google Maps'], yt: ['YouTube', 'YouTube'], phone: ['Telepon', 'Phone'], addr: ['Alamat', 'Address'],
   aboutH: ['Tentang PT Karya Sukses Polikemasindo', 'About PT Karya Sukses Polikemasindo'],
   aboutSub: ['Produsen kemasan plastik berbahan PP, PE, dan HD dari Gempol, Pasuruan.', 'A PP, PE and HD plastic packaging manufacturer from Gempol, Pasuruan.'],
-  histH: ['Sejarah Perusahaan', 'Company History'], histP: ['KSP berlokasi di Gempol, Pasuruan dan melayani kebutuhan kemasan plastik untuk perdagangan dan rumah tangga di Indonesia.', 'KSP is based in Gempol, Pasuruan and serves plastic packaging needs for trade and household use across Indonesia.'],
+  histH: ['Sejarah Perusahaan', 'Company History'], histP: ['PT Karya Sukses Polikemasindo berdiri pada tahun 2013 dan berlokasi di Gempol, Pasuruan. Kami melayani kebutuhan kemasan plastik untuk perdagangan dan rumah tangga di Indonesia.', 'KSP is based in Gempol, Pasuruan and serves plastic packaging needs for trade and household use across Indonesia.'],
   histNote: ['Tahun berdiri belum dicantumkan: sumber lama menyebut 2013 dan 1995.', 'Founding year not shown yet: legacy pages state both 2013 and 1995.'],
   visH: ['Visi', 'Vision'], vis: ['Menjadi produsen kemasan plastik terpercaya di Indonesia yang menyediakan produk berkualitas, konsisten, dan sesuai kebutuhan pasar perdagangan dan rumah tangga.', 'To be a trusted plastic packaging manufacturer in Indonesia, providing quality, consistent products that fit trade and household market needs.'],
   misH: ['Misi', 'Mission'],
