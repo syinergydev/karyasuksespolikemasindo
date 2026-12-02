@@ -151,3 +151,26 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .hslide img{width:100%;height:100%;object-fit:cover}
 .hslide:first-child{opacity:1}
 @keyframes heroFade{0%{opacity:0}4%{opacity:1}30%{opacity:1}36%{opacity:0}100%{opacity:0}}
+
+/* Revisi 4: beranda */
+.feat{position:relative;min-height:600px;display:flex;align-items:flex-end;overflow:hidden;background:var(--navy)}
+.feat-media{position:absolute;inset:0}
+.feat-media .hslide img{width:100%;height:100%;object-fit:cover}
+.feat::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,26,56,.85) 0%,rgba(6,26,56,.45) 60%,rgba(6,26,56,.15) 100%);pointer-events:none}
+.feat-in{position:relative;z-index:1;padding-block:96px;color:#fff}
+.feat-t{max-width:640px}
+.feat-ey{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);margin:0 0 14px;font-weight:600}
+.feat h2{color:#fff;font-size:clamp(30px,4vw,52px);margin:0 0 18px}
+.feat-p{font-size:17px;line-height:1.6;color:#e6eef8;margin:0 0 30px}
+.tent-g{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.tent-v .vid{width:100%;aspect-ratio:16/10;position:relative;border-radius:var(--r);overflow:hidden;border:0;padding:0;cursor:pointer;display:block}
+.tent-v .vid img{width:100%;height:100%;object-fit:cover;display:block}
+.pills{list-style:none;padding:0;margin:24px 0 30px;display:flex;flex-wrap:wrap;gap:10px}
+.pills li{border:1px solid var(--g2);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;color:var(--blue-d)}
+.vm{display:grid;grid-template-columns:1fr 1.4fr;gap:24px}
+.vm-c{background:#fff;border:1px solid var(--g2);border-radius:var(--r);padding:40px;border-top:4px solid var(--blue)}
+.vm-c h3{font-size:28px;margin:0 0 16px;color:var(--navy)}
+.vm-c p{margin:0;color:var(--mut);font-size:17px;line-height:1.6}
+.misi{margin:0;padding-left:22px;color:var(--mut);font-size:16px;line-height:1.6}
+.misi li{margin-bottom:12px}
+@media(max-width:900px){.tent-g,.vm{grid-template-columns:1fr}.feat{min-height:520px}}

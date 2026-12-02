@@ -1,5 +1,33 @@
 // Format: kunci: [Indonesia, English]
 export const S = {
+  xfeatEy: ['Produk & layanan', 'Products & services'],
+  xfeatH: ['Kemasan Plastik Berkualitas untuk Mendukung Bisnis Anda', 'Quality Plastic Packaging to Support Your Business'],
+  xfeatP: ['Kami menerima pesanan kemasan plastik, memproduksi kantong dan kemasan berbahan PP, LDPE, dan HDPE.', 'We accept plastic packaging orders, producing bags and packaging made from PP, LDPE and HDPE.'],
+  xfeatB: ['Lihat Layanan Kami', 'See Our Services'],
+  xtentEy: ['Tentang Kami', 'About Us'],
+  xtentH: ['Kemasan yang Dibutuhkan Bisnis Anda', 'The Packaging Your Business Needs'],
+  xtentP: ['PT Karya Sukses Polikemasindo berdiri pada tahun 2013 dan berlokasi di Gempol, Pasuruan. Kami memproduksi dan menyediakan kemasan plastik berbahan PP, PE, dan HD untuk kebutuhan perdagangan dan rumah tangga.', 'PT Karya Sukses Polikemasindo was founded in 2013 and is located in Gempol, Pasuruan. We produce and supply plastic packaging made from PP, PE and HD for trade and household needs.'],
+  xtentB: ['Selengkapnya tentang kami', 'Learn more about us'],
+  xp5r: ['Piagam 5R', '5R Certificate'],
+  xpgmp: ['Penerapan GMP', 'GMP Implementation'],
+  xpdek: ['Lebih dari satu dekade', 'More than a decade'],
+  xvisiH: ['Visi', 'Vision'],
+  xvisiP: ['Menjadi produsen kemasan plastik terpercaya di Indonesia yang menyediakan produk berkualitas, konsisten, dan sesuai kebutuhan pasar perdagangan dan rumah tangga.', 'To be a trusted plastic packaging manufacturer in Indonesia, providing quality and consistent products that meet the needs of trade and household markets.'],
+  xmisiH: ['Misi', 'Mission'],
+  xmisi: [[
+    'Menghasilkan produk kemasan plastik berbahan PP, PE, dan HD dengan kualitas stabil sesuai standar.',
+    'Menjaga konsistensi produksi untuk memenuhi kebutuhan pasar secara berkelanjutan.',
+    'Menyediakan produk yang praktis dan fungsional untuk perdagangan dan rumah tangga.',
+    'Meningkatkan layanan dan ketersediaan produk untuk mendukung distribusi pelanggan.',
+    'Mengembangkan proses produksi yang efisien dan berorientasi pada kepuasan pelanggan.'
+  ], [
+    'Produce plastic packaging made from PP, PE and HD with stable quality that meets standards.',
+    'Maintain consistent production to meet market needs over the long term.',
+    'Provide practical and functional products for trade and households.',
+    'Improve service and product availability to support customer distribution.',
+    'Develop efficient production processes focused on customer satisfaction.'
+  ]],
+
   skip: ['Lewati ke konten', 'Skip to content'],
   home: ['Beranda', 'Home'], about: ['Tentang Kami', 'About Us'], products: ['Produk Kami', 'Our Products'],
   certs: ['Sertifikasi', 'Certifications'], articles: ['Artikel', 'Articles'], contact: ['Kontak', 'Contact'],
