@@ -1,5 +1,5 @@
 import fs from 'node:fs'; import path from 'node:path';
-import { FLAGS, SITE, CATS, PRODUCTS, CERTS, PARTNERS, FIVE_R } from './src/data.mjs';
+import { FLAGS, SITE, CATS, PRODUCTS, CERTS, PARTNERS, FIVE_R, HERO_SLIDES } from './src/data.mjs';
 import { S } from './src/i18n.mjs';
 
 const OUT = 'dist';
@@ -71,10 +71,10 @@ const ld = () => `<script type="application/ld+json">${JSON.stringify({ '@contex
 /* ---------- halaman ---------- */
 const pages = {
   home: () => ({ title: t('seoHome'), desc: t('heroP'), extra: ld(), body: `
-<section class="hero"><div class="hero-media" data-par=".12">${img('hero-gedung', L ? 'KSP production facility in Gempol, Pasuruan' : 'Fasilitas produksi KSP di Gempol, Pasuruan', '', { eager: true })}</div>
+<section class="hero"><div class="hero-media" data-par=".12">${HERO_SLIDES.map((n, i) => `<div class="hslide" style="animation-delay:${i * 5}s">${i ? img(n, '', 'cover') : img(n, L ? 'KSP production facility in Gempol, Pasuruan' : 'Fasilitas produksi KSP di Gempol, Pasuruan', 'cover', { eager: true })}</div>`).join('')}</div>
 <div class="wrap hero-in">${eyebrow(t('heroTag'), 'light')}<h1 data-split>${t('heroH')}</h1><p class="lead light" data-hero>${t('heroP')}</p>
 <div class="btns" data-hero><a class="btn btn-w" href="${u('products')}">${t('explore')}</a><a class="btn btn-o" href="${u('contact')}">${t('cta')}</a></div></div><span class="scroll" aria-hidden="true">${t('scroll')}</span></section>
-<section class="sec"><div class="wrap prof"><div class="prof-m"><figure class="rv" data-img>${img('gedung-lebar', L ? 'KSP facility glass facade' : 'Fasad kaca fasilitas KSP', 'cover')}<figcaption>${t('cap1')}</figcaption></figure><div class="prof-s" data-img data-par="-.08">${img('roll', L ? 'Plastic film roll' : 'Gulungan film plastik')}</div></div>
+<section class="sec"><div class="wrap prof"><div class="prof-m"><figure class="rv" data-img>${img('gedung-lebar', L ? 'KSP facility glass facade' : 'Fasad kaca fasilitas KSP', 'cover')}<figcaption>${t('cap1')}</figcaption></figure></div>
 <div class="prof-t" data-rv>${eyebrow(t('profEy'))}<h2>${t('profH')}</h2><p class="lead">${t('profP1')}</p><p>${t('profP2')}</p>
 <dl class="facts"><div><dt>${t('fLoc')}</dt><dd>Gempol, Pasuruan</dd></div><div><dt>${t('fMat')}</dt><dd>PP · PE · HD</dd></div><div><dt>${t('fMkt')}</dt><dd>${t('fMktV')}</dd></div></dl><a class="btn btn-p" href="${u('about')}">${t('learn')}</a></div></div></section>
 <section class="sec dark"><div class="wrap qual"><div class="qual-h">${sectionHead(t('qEy'), t('qH'), '', 'light')}</div><ol class="qual-l">${S.q.map((q, i) => `<li data-rv><span class="num">0${i + 1}</span><div><h3>${pk(q[0])}</h3><p>${pk(q[1])}</p></div></li>`).join('')}</ol></div></section>
