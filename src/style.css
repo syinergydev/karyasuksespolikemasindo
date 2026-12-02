@@ -189,3 +189,20 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .gtile .ph{height:100%}
 @media(max-width:900px){.info-g{grid-template-columns:1fr 1fr}.gtile{flex-basis:240px}}
 @media(max-width:560px){.info-g{grid-template-columns:1fr}}
+
+/* Sentuhan akhir */
+.hero-media .ph span{display:none}
+.hero-media .ph{background:radial-gradient(ellipse at 70% 30%,rgba(0,102,178,.55),transparent 60%),linear-gradient(135deg,#061A38 0%,#0A2A55 100%)}
+.vcard{display:flex;align-items:center;gap:32px;background:linear-gradient(135deg,#061A38 0%,#0A2A55 100%);color:#fff;border-radius:var(--r);padding:48px;text-decoration:none;transition:transform .3s,box-shadow .3s;box-shadow:0 10px 30px rgba(6,26,56,.15)}
+.vcard:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(6,26,56,.25)}
+.vplay{flex:0 0 84px;height:84px;border-radius:50%;background:var(--blue);position:relative;box-shadow:0 0 0 12px rgba(0,102,178,.25)}
+.vplay::after{content:"";position:absolute;top:50%;left:54%;transform:translate(-50%,-50%);border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+.veyebrow{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-weight:600;margin-bottom:8px}
+.vtxt h3{color:#fff;font-size:clamp(22px,3vw,32px);margin:0 0 10px}
+.vtxt p{color:#d6e2f2;margin:0 0 18px;font-size:16px;line-height:1.6}
+.vbtn{display:inline-block;background:#fff;color:var(--navy);padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px}
+.info{transition:transform .3s,box-shadow .3s}
+.info:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(6,26,56,.08)}
+.vm-c,.info,.tags span{transition:box-shadow .3s}
+.vm-c:hover{box-shadow:0 14px 32px rgba(6,26,56,.08)}
+@media(max-width:700px){.vcard{flex-direction:column;align-items:flex-start;padding:32px;gap:20px}.vplay{flex-basis:64px;width:64px;height:64px}}
