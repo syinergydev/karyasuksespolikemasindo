@@ -62,3 +62,11 @@ Backend formulir (kirim email/simpan lead) · admin/CMS produk & artikel · hala
 - Section tampil di Beranda (setelah Sertifikasi, sebelum Video) dan Tentang Kami (setelah Sertifikasi, sebelum CTA) — 1 komponen `partners()` di build.mjs.
 - Teks ID/EN di src/i18n.mjs (`partH`, `partP`, `partNote`). Catatan verifikasi mengikuti flag `DEMO_NOTES`: hilang otomatis saat flag dimatikan untuk live — pastikan konfirmasi owner sudah ada sebelum itu.
 - Deploy GitHub Pages: push ke `main`, aktifkan Settings → Pages → Source: GitHub Actions (workflow ada di .github/workflows/pages.yml). `dist/` juga sudah siap dipublikasikan langsung.
+
+## Revisi 2 Des 2026 (audit cepat + perbaikan)
+- Beranda: bagian "Lini Produk" dihapus. Judul galeri beranda diganti: "Fasilitas dan proses produksi kami" (ID/EN).
+- Tentang Kami: galeri dipangkas dari 4 menjadi 3 gambar (produk-semua dihapus dari galeri).
+- Mitra & Relasi Bisnis: logo kini bergerak horizontal (marquee, berhenti saat disorot kursor; nonaktif jika pengguna memilih "kurangi gerakan").
+- Video profil: cukup tempel URL YouTube di `YT_URL` (src/data.mjs). ID video dibaca otomatis.
+- Pembaruan konten: teks sumber ada di src/i18n.mjs dan src/data.mjs, lalu jalankan `node build.mjs`.
+- Audit terbuka: kontras tombol biru, status logo mitra, dan sertifikasi Halal (lihat bagian 5).

@@ -5,6 +5,9 @@ export const FLAGS = {
   SHOW_HOURS: false,     // sumber asli kontradiktif (24 jam vs Sen-Sab 08.00-17.00)
   SITE_URL: 'https://karyasuksespolikemasindo.com',
 };
+// Cukup tempel URL YouTube di sini; ID video dibaca otomatis.
+const ytId = u => ((u || '').match(/(?:youtu\.be\/|v=)([\w-]{11})/) || [])[1] || '';
+const YT_URL = 'https://youtu.be/zX1A9mJinP4';
 export const SITE = {
   name: 'PT Karya Sukses Polikemasindo', short: 'KSP',
   founded: null,         // 2013 vs 1995 di sumber -> isi setelah owner konfirmasi
@@ -14,7 +17,7 @@ export const SITE = {
   email: 'karya_sp_marketing2@hotmail.com',
   maps: 'https://maps.app.goo.gl/68Wu5j7uqQmfWudo9',
   mapsEmbed: 'https://www.google.com/maps?q=Jl.%20Gempol%20Bypass%2C%20Sejo%2C%20Winong%2C%20Kec.%20Gempol%2C%20Pasuruan%2C%20Jawa%20Timur%2067155&output=embed',
-  youtube: 'https://youtu.be/zX1A9mJinP4', youtubeId: 'zX1A9mJinP4',
+  youtube: YT_URL, youtubeId: ytId(YT_URL),
   socials: { instagram: '', facebook: '', tiktok: '', linkedin: '' }, // isi URL resmi -> otomatis tampil
 };
 // k = slug, img = kunci gambar

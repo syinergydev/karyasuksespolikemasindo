@@ -23,7 +23,7 @@ export const S = {
     [['Perdagangan dan rumah tangga', 'Trade and household'], ['Produk praktis, kuat, dan tahan lama untuk aktivitas sehari-hari.', 'Practical, strong and durable products for everyday use.']],
     [['Komitmen pada pelanggan', 'Customer commitment'], ['Konsultasi dan pemesanan dilayani tim kami untuk memenuhi kebutuhan kemasan Anda.', 'Our team handles consultation and orders to meet your packaging needs.']],
   ],
-  vsEy: ['Galeri', 'Gallery'], vsH: ['Dari fasilitas hingga lini produk', 'From our facility to our product lines'],
+  vsEy: ['Galeri', 'Gallery'], vsH: ['Fasilitas dan proses produksi kami', 'Our facility and production process'],
   cap1: ['Fasilitas KSP, Gempol, Pasuruan', 'KSP facility, Gempol, Pasuruan'], cap2: ['Tim Karya Sukses Polikemasindo', 'The Karya Sukses Polikemasindo team'],
   cap3: ['Film plastik pada mesin produksi', 'Plastic film on a production machine'], cap4: ['Ragam produk kemasan KSP', 'The KSP packaging range'],
   certEy: ['Standar', 'Standards'], certH: ['Quality, Standards & Certifications', 'Quality, Standards & Certifications'],
