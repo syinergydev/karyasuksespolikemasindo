@@ -1,6 +1,6 @@
 // Semua fakta diambil dari situs KSP asli (ZIP). Ubah di sini, lalu `npm run build`.
 export const FLAGS = {
-  DEMO_NOTES: false,      // tampilkan catatan "perlu konfirmasi owner" (matikan sebelum live)
+  DEMO_NOTES: true,      // tampilkan catatan "perlu konfirmasi owner" (matikan sebelum live)
   SHOW_PARTNERS: true,   // section Mitra & Relasi Bisnis aktif (versi demo; konfirmasi owner & izin logo sebelum live)
   SHOW_HOURS: true,      // jam operasional dari website resmi: Senin-Sabtu 08.00-17.00 WIB
   SITE_URL: 'https://karyasuksespolikemasindo.com',

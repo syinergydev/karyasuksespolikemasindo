@@ -206,3 +206,6 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .vm-c,.info,.tags span{transition:box-shadow .3s}
 .vm-c:hover{box-shadow:0 14px 32px rgba(6,26,56,.08)}
 @media(max-width:700px){.vcard{flex-direction:column;align-items:flex-start;padding:32px;gap:20px}.vplay{flex-basis:64px;width:64px;height:64px}}
+
+/* Placeholder: teks disembunyikan, hanya latar */
+.ph span{display:none}
