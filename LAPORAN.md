@@ -70,3 +70,9 @@ Backend formulir (kirim email/simpan lead) · admin/CMS produk & artikel · hala
 - Video profil: cukup tempel URL YouTube di `YT_URL` (src/data.mjs). ID video dibaca otomatis.
 - Pembaruan konten: teks sumber ada di src/i18n.mjs dan src/data.mjs, lalu jalankan `node build.mjs`.
 - Audit terbuka: kontras tombol biru, status logo mitra, dan sertifikasi Halal (lihat bagian 5).
+
+## Revisi 2 (lanjutan)
+- Tentang Kami: gambar rol kecil di samping foto gedung dihapus (foto gedung dipertahankan).
+- Produk: tampil 3 kategori (PP, PE, HDPE). Flexible & Custom disembunyikan dengan `hide: true` di src/data.mjs; hapus tanda itu untuk menampilkan lagi.
+- Beranda: hero memakai 3 foto yang bergantian pelan (fade). Daftar foto di `HERO_SLIDES` (src/data.mjs). Jika pengguna memilih "kurangi gerakan", hanya foto pertama yang tampil.
+- Belum diputuskan: arti "galeri di beranda ganti visi" (lihat catatan terpisah).

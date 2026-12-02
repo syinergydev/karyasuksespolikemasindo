@@ -2,7 +2,7 @@
 export const FLAGS = {
   DEMO_NOTES: true,      // tampilkan catatan "perlu konfirmasi owner" (matikan sebelum live)
   SHOW_PARTNERS: true,   // section Mitra & Relasi Bisnis aktif (versi demo; konfirmasi owner & izin logo sebelum live)
-  SHOW_HOURS: false,     // sumber asli kontradiktif (24 jam vs Sen-Sab 08.00-17.00)
+  SHOW_HOURS: true,      // jam operasional dari website resmi: Senin-Sabtu 08.00-17.00 WIB
   SITE_URL: 'https://karyasuksespolikemasindo.com',
 };
 // Cukup tempel URL YouTube di sini; ID video dibaca otomatis.
@@ -10,7 +10,7 @@ const ytId = u => ((u || '').match(/(?:youtu\.be\/|v=)([\w-]{11})/) || [])[1] ||
 const YT_URL = 'https://youtu.be/zX1A9mJinP4';
 export const SITE = {
   name: 'PT Karya Sukses Polikemasindo', short: 'KSP',
-  founded: null,         // 2013 vs 1995 di sumber -> isi setelah owner konfirmasi
+  founded: '2013',        // dari website resmi: berdiri pada tahun 2013 di Gempol, Pasuruan
   address: 'Jl. Gempol Bypass, Sejo, Winong, Kec. Gempol, Pasuruan, Jawa Timur 67155',
   phone: '(0343) 842570', phoneTel: '+62343842570',
   wa: '6287851516522', waLabel: '0878-5151-6522',
@@ -21,7 +21,7 @@ export const SITE = {
   socials: { instagram: '', facebook: '', tiktok: '', linkedin: '' }, // isi URL resmi -> otomatis tampil
 };
 // k = slug, img = kunci gambar
-export const CATS = [
+const CATS_ALL = [
   { k: 'pp', code: 'PP', img: 'prod-pp',
     name: ['PP — Polypropylene', 'PP — Polypropylene'],
     tag: ['Ringan, transparan, tahan panas', 'Lightweight, clear, heat resistant'],
@@ -40,13 +40,13 @@ export const CATS = [
     desc: ['Solusi plastik kuat dan kaku untuk kantong belanja serta kemasan makanan panas, dari kebutuhan rumah tangga hingga UMKM.', 'A strong, rigid plastic solution for shopping bags and hot-food packaging, from household needs to small businesses.'],
     adv: [['Kaku dan tahan sobek', 'Rigid and tear resistant'], ['Tahan suhu ekstrem, termasuk kuah panas', 'Withstands extreme temperatures, including hot broth'], ['Tersedia varian food grade', 'Food-grade variants available']],
     specs: [[['Produk utama', 'Main products'], ['Tas kresek / kantong belanja', 'Carrier and shopping bags']], [['Suhu', 'Temperature'], ['Tahan suhu ekstrem', 'Extreme-temperature tolerant']], [['Varian', 'Variants'], ['Food grade', 'Food grade']]] },
-  { k: 'flexible', code: 'Flexible', img: 'prod-flex',
+  { hide: true, k: 'flexible', code: 'Flexible', img: 'prod-flex',
     name: ['Flexible Packaging', 'Flexible Packaging'],
     tag: ['Laminasi multilayer, printing hingga 8 warna', 'Multilayer lamination, up to 8-colour printing'],
     desc: ['Kemasan laminasi multilayer dengan printing hingga 8 warna untuk produk FMCG.', 'Multilayer laminated packaging with up to 8-colour printing for FMCG products.'],
     adv: [['Laminasi multilayer', 'Multilayer lamination'], ['Printing hingga 8 warna', 'Printing up to 8 colours'], ['Dirancang untuk produk FMCG', 'Designed for FMCG products']],
     specs: [[['Struktur', 'Structure'], ['Multilayer (3-Ply, 5-Ply)*', 'Multilayer (3-ply, 5-ply)*']], [['Printing', 'Printing'], ['Hingga 8 warna', 'Up to 8 colours']], [['Segmen', 'Segment'], ['FMCG', 'FMCG']]] },
-  { k: 'custom', code: 'Custom', img: 'prod-custom',
+  { hide: true, k: 'custom', code: 'Custom', img: 'prod-custom',
     name: ['Custom Packaging', 'Custom Packaging'],
     tag: ['Desain sesuai brand Anda', 'Designed around your brand'],
     desc: ['Kemasan dengan desain sesuai brand Anda, dari konsep hingga produksi di satu tempat.', 'Packaging designed around your brand, from concept to production in one place.'],
@@ -54,7 +54,7 @@ export const CATS = [
     specs: [[['Layanan', 'Service'], ['Desain & produksi kemasan', 'Packaging design & production']], [['Opsi bahan', 'Material options'], ['PP, PE, HD, multilayer', 'PP, PE, HD, multilayer']], [['Spesifikasi', 'Specifications'], ['Sesuai permintaan*', 'Made to order*']]] },
 ];
 // c = kategori, n = nama [id,en], m = mikron (opsional), pos = fokus gambar
-export const PRODUCTS = [
+const PRODUCTS_ALL = [
   { c: 'pp', img: 'roll', pos: '50% 50%', n: ['Kemasan PP Roll 20 Mikron', 'PP Packaging Roll 20 Micron'], m: 20 },
   { c: 'pp', img: 'prod-pp', pos: '50% 20%', n: ['Kemasan PP Sheet 50 Mikron', 'PP Packaging Sheet 50 Micron'], m: 50 },
   { c: 'pp', img: 'prod-pp', pos: '50% 70%', n: ['Kemasan PP Transparan 100 Mikron', 'Clear PP Packaging 100 Micron'], m: 100 },
@@ -77,6 +77,11 @@ export const PRODUCTS = [
   { c: 'custom', img: 'prod-custom', pos: '50% 85%', n: ['Custom OEM Full Packaging Solution', 'Custom OEM Full Packaging Solution'] },
 ];
 // Hanya yang teridentifikasi dari aset. Tanpa nomor/tanggal sertifikat.
+// Kategori yang tampil: tandai hide:true untuk menyembunyikan, hapus tanda itu untuk menampilkan lagi.
+export const CATS = CATS_ALL.filter(c => !c.hide);
+export const PRODUCTS = PRODUCTS_ALL.filter(p => CATS.some(c => c.k === p.c));
+// 3 foto hero yang bergantian (ganti/tambah nama gambar di sini)
+export const HERO_SLIDES = ['hero-gedung', 'gedung-lebar', 'mesin'];
 export const CERTS = [
   { k: 'halal', n: ['Halal BPJPH', 'Halal BPJPH'], d: ['KSP menyatakan telah bersertifikat Halal BPJPH.', 'KSP states it holds Halal BPJPH certification.'] },
   { k: 'iso', n: ['ISO 9001', 'ISO 9001'], d: ['Tercatat sebagai perusahaan terdaftar ISO 9001 (sistem manajemen mutu).', 'Listed as an ISO 9001 registered company (quality management).'] },
