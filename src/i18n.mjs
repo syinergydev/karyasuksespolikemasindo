@@ -1,33 +1,5 @@
 // Format: kunci: [Indonesia, English]
 export const S = {
-  xp5r: ['Piagam 5R', '5R Certificate'],
-  xpgmp: ['Penerapan GMP', 'GMP Implementation'],
-  xpdek: ['Lebih dari satu dekade', 'More than a decade'],
-
-  xinfoH: ['Informasi Perusahaan', 'Company Information'],
-  xinfoLokH: ['Lokasi', 'Location'], xinfoLok: ['Gempol, Pasuruan, Jawa Timur', 'Gempol, Pasuruan, East Java'],
-  xinfoThnH: ['Berdiri', 'Founded'], xinfoThn: ['Tahun 2013', 'Year 2013'],
-  xinfoJamH: ['Jam Operasional', 'Working Hours'], xinfoJam: ['Senin – Sabtu, 08.00 – 17.00 WIB', 'Monday – Saturday, 08.00 – 17.00 WIB'],
-  xinfoWaH: ['WhatsApp', 'WhatsApp'], xinfoWa: ['0878-5151-6522', '0878-5151-6522'],
-  xgalH: ['Dokumentasi Kami', 'Our Documentation'],
-  xgalP: ['Foto dokumentasi asli KSP akan ditampilkan di sini.', 'Original KSP documentation will be shown here.'],
-  xtentH2: ['Tentang Karya Sukses Polikemasindo', 'About Karya Sukses Polikemasindo'],
-  xtentP2: ['PT Karya Sukses Polikemasindo berdiri pada tahun 2013 dan berlokasi di Gempol, Pasuruan. Kami memproduksi dan menyediakan kemasan plastik berbahan PP, PE, dan HD untuk kebutuhan perdagangan dan rumah tangga. Produk kami digunakan untuk pengemasan barang dagangan, penyimpanan bahan, hingga kebutuhan rumah tangga yang membutuhkan kemasan kuat dan praktis.', 'PT Karya Sukses Polikemasindo was founded in 2013 and is located in Gempol, Pasuruan. We produce and supply plastic packaging made from PP, PE and HD for trade and household needs.'],
-
-  xprodH: ['Produk Unggulan', 'Featured Products'],
-  xvisiH: ['Visi', 'Vision'],
-  xvisiP: ['Menjadi produsen kemasan plastik terpercaya di Indonesia yang menyediakan produk berkualitas, konsisten, dan sesuai kebutuhan pasar perdagangan dan rumah tangga.', 'A trusted plastic packaging manufacturer in Indonesia.'],
-  xmisiH: ['Misi', 'Mission'],
-  xmisi: [[
-    'Menghadirkan solusi kemasan yang responsif, presisi, dan kompetitif.',
-    'Didukung sistem produksi efisien dan jaminan mutu yang ketat.',
-    'Pengiriman tepat waktu serta layanan purna jual yang andal.'
-  ], [
-    'Responsive, precise and competitive packaging solutions.',
-    'Supported by efficient production and strict quality assurance.',
-    'On-time delivery and reliable after-sales service.'
-  ]],
-
   skip: ['Lewati ke konten', 'Skip to content'],
   home: ['Beranda', 'Home'], about: ['Tentang Kami', 'About Us'], products: ['Produk Kami', 'Our Products'],
   certs: ['Sertifikasi', 'Certifications'], articles: ['Artikel', 'Articles'], contact: ['Kontak', 'Contact'],
@@ -54,7 +26,7 @@ export const S = {
   vsEy: ['Galeri', 'Gallery'], vsH: ['Fasilitas dan proses produksi kami', 'Our facility and production process'],
   cap1: ['Fasilitas KSP, Gempol, Pasuruan', 'KSP facility, Gempol, Pasuruan'], cap2: ['Tim Karya Sukses Polikemasindo', 'The Karya Sukses Polikemasindo team'],
   cap3: ['Film plastik pada mesin produksi', 'Plastic film on a production machine'], cap4: ['Ragam produk kemasan KSP', 'The KSP packaging range'],
-  certEy: ['Standar', 'Standards'], certH: ['Quality, Standards & Certifications', 'Quality, Standards & Certifications'],
+  certEy: ['Standar', 'Standards'], certH: ['Mutu, Standar, dan Sertifikasi', 'Quality, Standards & Certifications'],
   certP: ['Akreditasi dan kemitraan yang mendukung mutu produk KSP.', 'Accreditations and partnerships that support KSP product quality.'], certAll: ['Lihat Sertifikasi', 'View Certifications'],
   certNote: ['Untuk dokumen sertifikat dan masa berlaku terkini, silakan hubungi tim KSP.', 'For certificate documents and current validity, please contact the KSP team.'],
   partH: ['Mitra & Relasi Bisnis KSP', 'KSP Business Connections'],
@@ -68,7 +40,7 @@ export const S = {
   wa: ['WhatsApp', 'WhatsApp'], email: ['Email', 'Email'], maps: ['Google Maps', 'Google Maps'], yt: ['YouTube', 'YouTube'], phone: ['Telepon', 'Phone'], addr: ['Alamat', 'Address'],
   aboutH: ['Tentang PT Karya Sukses Polikemasindo', 'About PT Karya Sukses Polikemasindo'],
   aboutSub: ['Produsen kemasan plastik berbahan PP, PE, dan HD dari Gempol, Pasuruan.', 'A PP, PE and HD plastic packaging manufacturer from Gempol, Pasuruan.'],
-  histH: ['Sejarah Perusahaan', 'Company History'], histP: ['PT Karya Sukses Polikemasindo berdiri pada tahun 2013 dan berlokasi di Gempol, Pasuruan. Kami melayani kebutuhan kemasan plastik untuk perdagangan dan rumah tangga di Indonesia.', 'KSP is based in Gempol, Pasuruan and serves plastic packaging needs for trade and household use across Indonesia.'],
+  histH: ['Sejarah Perusahaan', 'Company History'], histP: ['KSP berlokasi di Gempol, Pasuruan dan melayani kebutuhan kemasan plastik untuk perdagangan dan rumah tangga di Indonesia.', 'KSP is based in Gempol, Pasuruan and serves plastic packaging needs for trade and household use across Indonesia.'],
   histNote: ['Tahun berdiri belum dicantumkan: sumber lama menyebut 2013 dan 1995.', 'Founding year not shown yet: legacy pages state both 2013 and 1995.'],
   visH: ['Visi', 'Vision'], vis: ['Menjadi produsen kemasan plastik terpercaya di Indonesia yang menyediakan produk berkualitas, konsisten, dan sesuai kebutuhan pasar perdagangan dan rumah tangga.', 'To be a trusted plastic packaging manufacturer in Indonesia, providing quality, consistent products that fit trade and household market needs.'],
   misH: ['Misi', 'Mission'],

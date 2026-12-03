@@ -78,10 +78,10 @@ const PRODUCTS_ALL = [
 ];
 // Hanya yang teridentifikasi dari aset. Tanpa nomor/tanggal sertifikat.
 // Kategori yang tampil: tandai hide:true untuk menyembunyikan, hapus tanda itu untuk menampilkan lagi.
-export const CATS = [];
+export const CATS = CATS_ALL.filter(c => !c.hide);
 export const PRODUCTS = PRODUCTS_ALL.filter(p => CATS.some(c => c.k === p.c));
 // 3 foto hero yang bergantian (ganti/tambah nama gambar di sini)
-export const HERO_SLIDES = ['hero-gedung'];
+export const HERO_SLIDES = ['hero-gedung', 'gedung-lebar', 'mesin'];
 export const CERTS = [
   { k: 'halal', n: ['Halal BPJPH', 'Halal BPJPH'], d: ['KSP menyatakan telah bersertifikat Halal BPJPH.', 'KSP states it holds Halal BPJPH certification.'] },
   { k: 'iso', n: ['ISO 9001', 'ISO 9001'], d: ['Tercatat sebagai perusahaan terdaftar ISO 9001 (sistem manajemen mutu).', 'Listed as an ISO 9001 registered company (quality management).'] },
