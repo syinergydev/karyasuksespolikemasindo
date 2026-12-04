@@ -24,13 +24,45 @@
     });
     dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   }
-  /* video background inline */
-  const ybg = $('[data-ytbg]');
-  if (ybg) {
-    const loadY = () => { if (ybg.dataset.loaded || rm) return; ybg.dataset.loaded='1';
-      ybg.src = `https://www.youtube-nocookie.com/embed/${ybg.dataset.ytbg}?autoplay=1&mute=1&controls=0&loop=1&playlist=${ybg.dataset.ytbg}&playsinline=1&modestbranding=1&rel=0`;
-      ybg.addEventListener('load', () => ybg.closest('.vid2-frame')?.classList.add('ready'), { once:true }); };
-    if ('IntersectionObserver' in window) { const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){loadY(); io.disconnect();}},{rootMargin:'200px'}); io.observe(ybg);} else loadY();
+  /* video profil: diputar di dalam halaman dengan pemutar YouTube (ada suara dan kontrol) */
+  const loadYT = cb => {
+    if (window.YT && window.YT.Player) return cb();
+    window.onYouTubeIframeAPIReady = cb;
+    const sc = d.createElement('script');
+    sc.src = 'https://www.youtube.com/iframe_api';
+    sc.onerror = cb;
+    d.head.appendChild(sc);
+  };
+  const ypf = $('[data-yt-frame]');
+  if (ypf) {
+    const yb = $('.vid2-play', ypf);
+    yb.addEventListener('click', e => {
+      e.preventDefault();
+      if (ypf.classList.contains('is-playing')) return;
+      ypf.classList.add('is-playing');
+      const host = d.createElement('div');
+      host.className = 'vid2-host';
+      ypf.appendChild(host);
+      loadYT(() => {
+        if (!(window.YT && window.YT.Player)) {
+          const f = d.createElement('iframe');
+          f.src = `https://www.youtube-nocookie.com/embed/${yb.dataset.yt}?autoplay=1&rel=0&modestbranding=1&playsinline=1`;
+          f.title = yb.getAttribute('aria-label') || '';
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          f.allowFullscreen = true;
+          host.appendChild(f);
+          return;
+        }
+        new window.YT.Player(host, {
+          videoId: yb.dataset.yt,
+          width: '100%', height: '100%',
+          playerVars: { rel: 0, modestbranding: 1, playsinline: 1, autoplay: 1 },
+          events: {
+            onError: () => { ypf.classList.remove('is-playing'); ypf.classList.add('is-fb'); host.remove(); }
+          }
+        });
+      });
+    });
   }
   /* video modal */
   const vd = $('#vdlg');
