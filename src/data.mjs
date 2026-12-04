@@ -60,7 +60,7 @@ const PRODUCTS_ALL = [
   { c: 'pp', img: 'prod-pp', pos: '50% 70%', n: ['Kemasan PP Transparan 100 Mikron', 'Clear PP Packaging 100 Micron'], m: 100 },
   { c: 'pp', img: 'prod-pp', pos: '30% 45%', n: ['Kemasan PP Food Grade 200 Mikron', 'Food-Grade PP Packaging 200 Micron'], m: 200 },
   { c: 'pe', img: 'prod-pe', pos: '50% 30%', n: ['Kantong PE LDPE 30 Mikron', 'LDPE PE Bag 30 Micron'], m: 30 },
-  { c: 'pe', img: 'mesin', pos: '45% 40%', n: ['Wrapping PE LLDPE Industri', 'Industrial LLDPE PE Wrapping'] },
+  { c: 'pe', img: 'prod-pe', pos: '45% 40%', n: ['Wrapping PE LLDPE Industri', 'Industrial LLDPE PE Wrapping'] },
   { c: 'pe', img: 'prod-pe', pos: '50% 80%', n: ['Kantong PE Kedap Air 100 Mikron', 'Waterproof PE Bag 100 Micron'], m: 100 },
   { c: 'pe', img: 'roll', pos: '20% 50%', n: ['PE Roll Film 500 Mikron', 'PE Roll Film 500 Micron'], m: 500 },
   { c: 'hdpe', img: 'prod-hdpe', pos: '20% 50%', n: ['Kantong Belanja HDPE 50 Mikron', 'HDPE Shopping Bag 50 Micron'], m: 50 },
@@ -82,6 +82,12 @@ export const CATS = CATS_ALL.filter(c => !c.hide);
 export const PRODUCTS = PRODUCTS_ALL.filter(p => CATS.some(c => c.k === p.c));
 // 3 foto hero yang bergantian (ganti/tambah nama gambar di sini)
 export const HERO_SLIDES = ['hero-gedung', 'gedung-lebar', 'mesin'];
+export const LIVE_GALLERY = ['live-gal-1-1','live-gal-2-1','live-gal-3-1','live-gal-4-1','live-gal-5-1','live-gal-6-1','live-gal-7-1','live-gal-8-1','live-gal-9-1'];
+export const CAT_GALLERY = {
+  pp: ['prod-pp','roll'],
+  pe: ['prod-pe','roll'],
+  hdpe: ['prod-hdpe'],
+};
 export const CERTS = [
   { k: 'halal', n: ['Halal BPJPH', 'Halal BPJPH'], d: ['KSP menyatakan telah bersertifikat Halal BPJPH.', 'KSP states it holds Halal BPJPH certification.'] },
   { k: 'iso', n: ['ISO 9001', 'ISO 9001'], d: ['Tercatat sebagai perusahaan terdaftar ISO 9001 (sistem manajemen mutu).', 'Listed as an ISO 9001 registered company (quality management).'] },

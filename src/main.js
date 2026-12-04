@@ -24,12 +24,32 @@
     });
     dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   }
-  /* video */
-  const vd = $('#vdlg'), vb = $('.vid');
-  if (vd && vb) {
-    vb.addEventListener('click', () => { $('.vbox', vd).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vb.dataset.yt}?autoplay=1&rel=0" title="${vb.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; vd.showModal(); });
+  /* video background inline */
+  const ybg = $('[data-ytbg]');
+  if (ybg) {
+    const loadY = () => { if (ybg.dataset.loaded || rm) return; ybg.dataset.loaded='1';
+      ybg.src = `https://www.youtube-nocookie.com/embed/${ybg.dataset.ytbg}?autoplay=1&mute=1&controls=0&loop=1&playlist=${ybg.dataset.ytbg}&playsinline=1&modestbranding=1&rel=0`;
+      ybg.addEventListener('load', () => ybg.closest('.vid2-frame')?.classList.add('ready'), { once:true }); };
+    if ('IntersectionObserver' in window) { const io=new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)){loadY(); io.disconnect();}},{rootMargin:'200px'}); io.observe(ybg);} else loadY();
+  }
+  /* video modal */
+  const vd = $('#vdlg');
+  if (vd) {
+    $$('.vid[data-yt]').forEach(vb => vb.addEventListener('click', () => { $('.vbox', vd).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vb.dataset.yt}?autoplay=1&rel=0" title="${vb.dataset.title||''}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; vd.showModal(); }));
     vd.addEventListener('close', () => { $('.vbox', vd).innerHTML = ''; });
     vd.addEventListener('click', e => { if (e.target === vd) vd.close(); });
+  }
+  /* product gallery */
+  const galMain = $('#pd-main img');
+  const galThumbs = $$('.pgal-th');
+  if (galMain && galThumbs.length) {
+    galThumbs.forEach(b => b.addEventListener('click', () => {
+      const im=b.querySelector('img'); if(!im) return;
+      galMain.src = im.getAttribute('src') || im.src; galMain.alt = im.alt || galMain.alt;
+      galMain.style.objectPosition = im.style.objectPosition || '50% 50%';
+      galThumbs.forEach(x=>x.classList.remove('on')); b.classList.add('on');
+    }));
+    galThumbs[0].classList.add('on');
   }
 
   /* filter + pencarian */
