@@ -145,7 +145,7 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
 .vid2-frame img{object-fit:cover}
 .vid2-copy h2{margin-bottom:20px}.vid2-copy p+p{margin-top:16px}.vid2-copy .btn{margin-top:28px}
 .cp-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.cp-actions .btn{margin-top:0}
-.vid2-play{position:absolute;inset:0;display:grid;place-items:center;text-decoration:none;color:#fff;background:linear-gradient(rgba(6,26,56,.25),rgba(6,26,56,.45))}
+.vid2-play{position:absolute;inset:0;width:100%;border:0;padding:0;font:inherit;cursor:pointer;appearance:none;display:grid;place-items:center;text-decoration:none;color:#fff;background:linear-gradient(rgba(6,26,56,.25),rgba(6,26,56,.45))}
 .vid2-play span{width:76px;height:76px;border-radius:50%;background:#fff;color:var(--blue-d);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:transform .25s ease}
 .vid2-play:hover span{transform:scale(1.06)}
 .vid2-play:focus-visible{outline:3px solid var(--sky);outline-offset:-3px}
@@ -306,4 +306,27 @@ dialog{border:0;border-radius:var(--rl);padding:0;max-width:min(960px,94vw);widt
   .prof,.prof.flip,.hist2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,40px);align-items:center}
   .prof>*,.hist2>*{min-width:0}
   .prof-m figure img{aspect-ratio:4/5}
+}
+
+/* Logo mitra: gambar dibatasi di dalam kartu (tidak terpotong, tidak turun) */
+.part .pl{display:flex;align-items:center;justify-content:center;overflow:hidden}
+.part .pl img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+
+/* HP (≤560px): kategori, kualitas, dan 5R digeser menyamping, tidak memanjang ke bawah */
+@media(max-width:560px){
+  .hcats,.qual-l,.five{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad) * -1);padding:4px var(--pad) 14px;scroll-padding-inline:var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch;border:0}
+  .hcats::-webkit-scrollbar,.qual-l::-webkit-scrollbar,.five::-webkit-scrollbar{display:none}
+  .hcat{flex:0 0 74%;scroll-snap-align:start}
+  .hcat-i{aspect-ratio:4/3;padding:14px}
+  .hcat-b{padding:16px;gap:8px}
+  .hcat-b h3{font-size:19px}
+  .hcat-tag{font-size:14px;min-height:0}
+  .hcat-btn{width:100%;justify-content:center}
+  .qual-l li{flex:0 0 78%;scroll-snap-align:start;display:block;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:14px}
+  .qual-l li:last-child{border:1px solid rgba(255,255,255,.18)}
+  .qual-l .num{display:block;margin-bottom:10px;font-size:26px}
+  .qual-l h3{font-size:18px}
+  .five li,.five li:first-child,.five li:last-child{flex:0 0 74%;scroll-snap-align:start;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:14px}
+  .five .num{font-size:28px;margin-bottom:10px}
+  .five h3{font-size:18px}
 }
